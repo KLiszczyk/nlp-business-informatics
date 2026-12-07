@@ -8,7 +8,7 @@ You get short individual exercises during the course. Each one is announced on T
 
 ## Where your work goes
 
-You hand in your exercises in **your own public GitHub repository** called `nlp-course`. You create it once and add every exercise to it.
+You hand in your exercises in **your own public GitHub repository** called `nlp-course`. You create it once and add every exercise to it. For each exercise there is an assignment on Teams: paste the link to your repository there.
 
 ```
 nlp-course/                          your own public repository
@@ -56,9 +56,14 @@ If Colab asks you to sign in to GitHub, allow it and repeat the steps.
 1. Open `https://github.com/<your-login>/nlp-course` in a private browser window.
 2. Click your file. It must open without signing in.
 
-### Step 4. Send me the link
+### Step 4. Paste the link in the Teams assignment
 
-Send the link to your file in a private message on Teams.
+1. In Teams, open our course team.
+2. Click **Assignments**.
+3. Open the assignment for this exercise.
+4. Click **+ Add work**, then **Link**.
+5. Paste the link to your repository, for example `https://github.com/<your-login>/nlp-course`, and click **Attach**.
+6. Click **Turn in**.
 
 ## Exercises
 

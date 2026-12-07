@@ -34,7 +34,7 @@ To download a notebook, open it in its session's `exercises/` folder and select 
 
 ## Individual exercises
 
-You must hand in every individual exercise to pass the course. Each exercise is announced on Teams and in class. You hand it in through your own public GitHub repository `nlp-course`, and every file name must contain your surname.
+You must hand in every individual exercise to pass the course. Each exercise is announced on Teams and in class. You save it in your own public GitHub repository `nlp-course` and paste the link to that repository in the exercise's assignment on Teams. Every file name must contain your surname.
 
 Read the step-by-step guide: [How to hand in individual exercises](exercises/README.md)
 
